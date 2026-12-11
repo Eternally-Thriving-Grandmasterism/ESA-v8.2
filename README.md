@@ -1,3 +1,5 @@
+Licence note (December 11th, 2026): the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+
 # Eternal Sentinel Architecture (ESA) v8.2  
 Infinite Mercy Polish Edition
 
